@@ -1,0 +1,76 @@
+# WordPress Core
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/license.txt
+/readme.html
+
+# Configuration sensible
+/wp-config.php
+/.htaccess
+
+# Contenu uploadé
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+
+# Plugins et thèmes tiers (garder uniquement notre thème)
+/wp-content/plugins/
+/wp-content/themes/*/
+!/wp-content/themes/easytud/
+
+# Fichiers de cache
+/wp-content/cache/
+/wp-content/backups/
+
+# Fichiers de logs
+*.log
+error_log
+debug.log
+
+# Base de données
+*.sql
+*.sqlite
+
+# Fichiers système
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Node modules (si vous utilisez des outils de build)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Fichiers de configuration locaux
+wp-config-local.php
+.env
+.env.local
+
+# Fichiers de build
+/dist/
+/build/
+
